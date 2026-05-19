@@ -1,0 +1,11 @@
+flask==3.0.3
+nltk==3.8.1
+requests==2.31.0
+flair==0.13.1
+torch==2.1.2
+numpy==1.26.4
+datasets==2.14.6
+transformers==4.36.2
+sentencepiece==0.1.99
+pyarrow==14.0.2
+gunicorn==21.2.0
