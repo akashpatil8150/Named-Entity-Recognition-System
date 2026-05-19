@@ -1,20 +1,20 @@
 ---
 title: NER System - Flair + Regex
-emoji: 🧠
+emoji: Ã°Å¸Â§Â 
 colorFrom: blue
 colorTo: indigo
 sdk: docker
 app_port: 7860
 pinned: false
 license: mit
-short_description: Named Entity Recognition using Flair deep learning + Regex patterns with 40K Indian names database
+short_description: NER using Flair + Regex with 40K Indian names
 ---
 
 # Advanced NER System - Flair + Regex + 40K Indian Names
 
 A production-ready Named Entity Recognition (NER) system that combines **Flair's pre-trained model** with **regex patterns** and a comprehensive **40,000+ Indian names database** for superior entity detection. Built with Flask for easy web-based interaction.
 
-## 🌟 Key Highlights
+## Ã°Å¸Å’Å¸ Key Highlights
 
 - **40,162 Indian Names Database**: Politicians, business leaders, and common names
 - **96.4% Overall Accuracy**: Tested and verified
@@ -22,7 +22,7 @@ A production-ready Named Entity Recognition (NER) system that combines **Flair's
 - **Hybrid Architecture**: Flair (deep learning) + Regex (pattern matching)
 - **Production Ready**: Clean codebase, REST API, web interface
 
-## 📊 Performance Metrics
+## Ã°Å¸â€œÅ  Performance Metrics
 
 | Metric | Value |
 |--------|-------|
@@ -34,7 +34,7 @@ A production-ready Named Entity Recognition (NER) system that combines **Flair's
 | Model Load Time | ~2 seconds |
 | Prediction Time | ~200ms per sentence |
 
-## 🎯 Supported Entity Types
+## Ã°Å¸Å½Â¯ Supported Entity Types
 
 ### Flair Model (Deep Learning)
 - **PERSON** - Person names (Narendra Modi, Mukesh Ambani, Rahul Sharma, etc.)
@@ -43,14 +43,14 @@ A production-ready Named Entity Recognition (NER) system that combines **Flair's
 - **MISCELLANEOUS** - Other named entities
 
 ### Regex Patterns
-- **📅 DATE** - Multiple formats (DD/MM/YYYY, January 15 2024, years, "tomorrow", "since 2023")
-- **⏰ TIME** - 24-hour (14:30) and 12-hour (2:30 PM) formats
-- **📱 MOBILE** - Indian mobile numbers (+91 9876543210, 9876543210)
-- **📧 EMAIL** - Email addresses (user@example.com)
-- **🌐 URL** - Website URLs (www.google.com, https://example.com)
-- **💰 MONEY** - Currency amounts (₹50,000, $100, €200, £150)
+- **Ã°Å¸â€œâ€¦ DATE** - Multiple formats (DD/MM/YYYY, January 15 2024, years, "tomorrow", "since 2023")
+- **Ã¢ÂÂ° TIME** - 24-hour (14:30) and 12-hour (2:30 PM) formats
+- **Ã°Å¸â€œÂ± MOBILE** - Indian mobile numbers (+91 9876543210, 9876543210)
+- **Ã°Å¸â€œÂ§ EMAIL** - Email addresses (user@example.com)
+- **Ã°Å¸Å’Â URL** - Website URLs (www.google.com, https://example.com)
+- **Ã°Å¸â€™Â° MONEY** - Currency amounts (Ã¢â€šÂ¹50,000, $100, Ã¢â€šÂ¬200, Ã‚Â£150)
 
-## 🌐 API Usage
+## Ã°Å¸Å’Â API Usage
 
 ### Endpoint: POST /api/analyze
 
@@ -73,20 +73,20 @@ curl -X POST https://<your-space-url>/api/analyze \
 }
 ```
 
-## 📁 Project Structure
+## Ã°Å¸â€œÂ Project Structure
 
 ```
-├── templates/
-│   └── index.html              # Web interface (TailwindCSS)
-├── app.py                      # Flask web application
-├── ner_system_hybrid.py        # Core NER system (Flair + Regex)
-├── indian_names_database.py    # 40,162 Indian names database
-├── requirements.txt            # Python dependencies
-├── Dockerfile                  # Docker configuration for HF Spaces
-└── README.md                   # This file
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ templates/
+Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ index.html              # Web interface (TailwindCSS)
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ app.py                      # Flask web application
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ ner_system_hybrid.py        # Core NER system (Flair + Regex)
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ indian_names_database.py    # 40,162 Indian names database
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ requirements.txt            # Python dependencies
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ Dockerfile                  # Docker configuration for HF Spaces
+Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ README.md                   # This file
 ```
 
-## 🔧 Technologies Used
+## Ã°Å¸â€Â§ Technologies Used
 
 - **Backend**: Flask 3.0
 - **NER Model**: Flair 0.13 (flair/ner-english-fast)
@@ -95,6 +95,6 @@ curl -X POST https://<your-space-url>/api/analyze \
 - **Frontend**: TailwindCSS, Font Awesome
 - **Deployment**: Docker on Hugging Face Spaces
 
-## 📄 License
+## Ã°Å¸â€œâ€ž License
 
 MIT License. The Flair `ner-english-fast` model is freely available for research and commercial use.
